@@ -7,9 +7,6 @@ This project focuses on the foundational architecture of Business Intelligenceâ€
 
 ---
 
-##  Data Model Architecture
-
-![Data Model Schema](docs/data_model_schema.png)
 
 ### Key Modeling Principles Applied:
 - **Star Schema Architecture:** Isolated Fact tables in the center surrounded by Dimensions; enforced strict 1-to-many ($1:N$) single-direction filter contexts.
